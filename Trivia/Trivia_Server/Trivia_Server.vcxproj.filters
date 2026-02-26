@@ -1,0 +1,326 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\structFiles">
+      <UniqueIdentifier>{d7415156-f745-4faa-bcd8-2393d4f20838}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\JsonRequestPacketDe/Serializer">
+      <UniqueIdentifier>{25f38b13-5252-4f98-a1a5-05fcf915424f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\JsonRequestPacketDe/Serializer">
+      <UniqueIdentifier>{cd55329f-7298-4e89-80e0-fcbef6a63a29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Managers">
+      <UniqueIdentifier>{443ce98f-5c9c-4076-b6ec-37e16a1fcaa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Managers">
+      <UniqueIdentifier>{aeec6fcf-d97c-465d-8b2d-3bccbd4ec6c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Handlers">
+      <UniqueIdentifier>{194a63aa-124f-4470-a692-0593dc7049fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Handlers">
+      <UniqueIdentifier>{f4c01e49-3bdc-4943-93c6-4334c573380d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Communicator/Factory/Server/Database">
+      <UniqueIdentifier>{9454f7b1-7d77-42e3-b7a8-551e4b2e95bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\General server classes">
+      <UniqueIdentifier>{8315dfb0-e5fe-4230-97e4-539f7c01512c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\General server classes">
+      <UniqueIdentifier>{bddd4262-d703-44c3-abbf-251a8b68e85f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\External libs">
+      <UniqueIdentifier>{02c44429-a49e-40fb-acc5-46b654407737}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\External libs">
+      <UniqueIdentifier>{660d81c9-1e30-495e-abbd-48d3fe7ac39f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Infrastructure">
+      <UniqueIdentifier>{e33b09b5-2ef3-4c77-b7e9-13ff8cb94e35}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LoginRequest.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="RequestId.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="RequestInfo.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="SignupRequest.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="SingupResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrorResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="RoomData.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="JoinRoomRequest.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetPlayersInRoom.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateRoomRequest.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="LogoutResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetRoomsResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetPlayersInRoomResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="getHighScoreResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="getPersonalStatsResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="JoinRoomResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateRoomResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="CloseRoomResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="StartGameResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetRoomStateResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="LeaveRoomResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="JsonRequestPacketDeserializer.h">
+      <Filter>Header Files\JsonRequestPacketDe/Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="JsonResponsePacketSerializer.h">
+      <Filter>Header Files\JsonRequestPacketDe/Serializer</Filter>
+    </ClInclude>
+    <ClInclude Include="RoomManager.h">
+      <Filter>Header Files\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginManager.h">
+      <Filter>Header Files\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="StatisticsManager.h">
+      <Filter>Header Files\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="IRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Communicator.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="RequestHandlerFactory.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="SqliteDataBase.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="Server.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="IDatabase.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="Room.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Question.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="UserStatistic.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="json.hpp">
+      <Filter>Header Files\External libs</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite3.h">
+      <Filter>Header Files\External libs</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite3ext.h">
+      <Filter>Header Files\External libs</Filter>
+    </ClInclude>
+    <ClInclude Include="LoggedUser.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="RoomAdminRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="RoomMemberRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="LeaveGameResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetQuestionResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="SubmitAnswerResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GetGameResultsResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerResults.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="SubmitAnswerRequest.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="GameData.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Header Files\General server classes</Filter>
+    </ClInclude>
+    <ClInclude Include="GameRequestHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="GameManager.h">
+      <Filter>Header Files\Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="RoshBeroshHandler.h">
+      <Filter>Header Files\Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="joinRoshResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="AddQuestionResponse.h">
+      <Filter>Header Files\structFiles</Filter>
+    </ClInclude>
+    <ClInclude Include="CryptoAlgorithm.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+    <ClInclude Include="OTPCryptoAlgorithm.h">
+      <Filter>Header Files\Communicator/Factory/Server/Database</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ServerMain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JsonRequestPacketDeserializer.cpp">
+      <Filter>Source Files\JsonRequestPacketDe/Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="JsonResponsePacketSerializer.cpp">
+      <Filter>Source Files\JsonRequestPacketDe/Serializer</Filter>
+    </ClCompile>
+    <ClCompile Include="StatisticsManager.cpp">
+      <Filter>Source Files\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="RoomManager.cpp">
+      <Filter>Source Files\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginManager.cpp">
+      <Filter>Source Files\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Communicator.cpp">
+      <Filter>Source Files\Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="RequestHandlerFactory.cpp">
+      <Filter>Source Files\Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="Server.cpp">
+      <Filter>Source Files\Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="SqliteDataBase.cpp">
+      <Filter>Source Files\Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="Question.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="LoggedUser.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Room.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="UserStatistic.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="sqlite3.c">
+      <Filter>Source Files\External libs</Filter>
+    </ClCompile>
+    <ClCompile Include="shell.c">
+      <Filter>Source Files\External libs</Filter>
+    </ClCompile>
+    <ClCompile Include="RoomAdminRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="RoomMemberRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="GameRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="GameManager.cpp">
+      <Filter>Source Files\Managers</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files\General server classes</Filter>
+    </ClCompile>
+    <ClCompile Include="IRequestHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="RoshBeroshHandler.cpp">
+      <Filter>Source Files\Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="OTPCryptoAlgorithm.cpp">
+      <Filter>Source Files\Infrastructure</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="TriviaDB.sqlite">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

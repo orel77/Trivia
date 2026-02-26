@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Trivia_Server", "Trivia_Server.vcxproj", "{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Debug|x64.ActiveCfg = Debug|x64
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Debug|x64.Build.0 = Debug|x64
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Debug|x86.ActiveCfg = Debug|Win32
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Debug|x86.Build.0 = Debug|Win32
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Release|x64.ActiveCfg = Release|x64
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Release|x64.Build.0 = Release|x64
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Release|x86.ActiveCfg = Release|Win32
+		{203AB4AB-49DD-4CE3-BEAB-9C032DDF018E}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D55F292F-CDE6-4184-B86B-A1C36AE8CDC9}
+	EndGlobalSection
+EndGlobal

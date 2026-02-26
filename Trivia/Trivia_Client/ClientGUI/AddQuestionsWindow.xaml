@@ -1,0 +1,438 @@
+﻿<Window x:Class="ClientGUI.AddQuestionsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientGUI"
+        mc:Ignorable="d"
+        Title="AddQuestionsWindow" Height="550" Width="800"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="Transparent"
+        MouseDown="Window_MouseDown"
+        >
+    <Border CornerRadius="12">
+        <Border.Background>
+            <ImageBrush ImageSource="/Images/LoginBG.jpg"/>
+        </Border.Background>
+
+        <Border CornerRadius="12"
+            BorderThickness="5"
+            Opacity="0.80">
+            <Border.BorderBrush>
+                <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 1">
+                    <GradientStop Color="#191970" Offset="0"/>
+                    <GradientStop Color="#000080" Offset="0.75"/>
+                    <GradientStop Color="#00008B" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.BorderBrush>
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0, 1" EndPoint="1, 0">
+                    <GradientStop Color="#191970" Offset="0"/>
+                    <GradientStop Color="#000080" Offset="0.75"/>
+                    <GradientStop Color="#00008B" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Text="Add Questions"
+                           Foreground="Darkgray"
+                           FontSize="12"
+                           FontFamily="Montserrant"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"
+                           Margin="10, 0, 0, 0"/>
+
+                    <Button x:Name="btnMusic"
+                            BorderThickness="0"
+                            Content=""
+                            Width="18"
+                            Height="18"
+                            Cursor="Hand"
+                            Grid.Column="1"                      
+                            Click="btnMusic_Click"
+                            Background="Transparent">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18" CornerRadius="12" Background="Transparent">
+                                    <Image Source="/Images/sound_on.png" x:Name="MusicImage"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="MusicImage" Property="Opacity" Value="0.7"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+
+                    <Button x:Name="btnMin"
+                        BorderThickness="0"
+                        Content="-"
+                        FontSize="20"
+                        Foreground="White"
+                        FontFamily="Montserrant"
+                        Cursor="Hand"
+                        Grid.Column="3"
+                        Click="btnMin_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="#6e0e87"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="#8a1da0"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18"
+                                    CornerRadius="9"
+                                    Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center"
+                                                  HorizontalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+
+                    <Button x:Name="btnClose"
+                        BorderThickness="0"
+                        Content="X"
+                        FontSize="12"
+                        Foreground="White"
+                        FontFamily="Montserrant"
+                        Cursor="Hand"
+                        Grid.Column="4"
+                        Click="btnClose_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="#801797"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="#9423A9"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18"
+                                    CornerRadius="9"
+                                    Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center"
+                                                  HorizontalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+
+                    </Button>
+
+                </Grid>
+                <StackPanel Width="470"
+                            Grid.Row="1"
+                            Orientation="Vertical"
+                            Margin="160,5,160,0">
+
+                    <TextBlock Text="ADD QUESTIONS"
+                            Foreground="White"
+                            FontSize="22"
+                            FontWeight="Medium"
+                            FontFamily="Montserrat"
+                            TextWrapping="Wrap"
+                            TextAlignment="Center"/>
+
+                    <TextBlock Text="Question"
+                                Foreground="DarkGray"
+                                FontSize="14"
+                                FontWeight="Medium"
+                                FontFamily="Montserrat"
+                                Margin="0, 25, 0, 0"
+                                />
+
+                    <TextBox x:Name="txtQuestion"
+                              FontSize="15"
+                              FontWeight="Medium"
+                              FontFamily="Montserrat"
+                              Background="Transparent"
+                              Foreground="White"
+                              CaretBrush="LightGray"
+                              BorderBrush="DarkGray"
+                              BorderThickness="0, 0, 0, 1"
+                              Height="28"
+                              VerticalContentAlignment="Center"
+                              Margin="0, 5, 0, 0">
+                    </TextBox>
+
+                    <TextBlock Text="First Answer"
+                        Foreground="DarkGray"
+                        FontSize="14"
+                        FontWeight="Medium"
+                        FontFamily="Montserrat"
+                        Margin="0, 35, 0, 0" />
+
+            <StackPanel Orientation="Horizontal" Margin="0, 5, 0, 0">
+                <TextBox x:Name="txtAnswer1"
+                        FontSize="15"
+                        FontWeight="Medium"
+                        FontFamily="Montserrat"
+                        Background="Transparent"
+                        Foreground="White"
+                        CaretBrush="LightGray"
+                        BorderBrush="DarkGray"
+                        BorderThickness="0, 0, 0, 1"
+                        Height="28"
+                        VerticalContentAlignment="Center"
+                        Margin="0, 5, 0, 0" 
+                        Width="400" />
+        <RadioButton x:Name="rbAnswer1"
+                     Content="Correct"
+                     Foreground="DarkGray"
+                     FontSize="14"
+                     FontWeight="Medium"
+                     FontFamily="Montserrat"
+                     VerticalAlignment="Center"
+                     IsChecked="True" 
+                     GroupName="AnswersGroup" />
+                    </StackPanel>
+
+                    <TextBlock Text="Second Answer"
+               Foreground="DarkGray"
+               FontSize="14"
+               FontWeight="Medium"
+               FontFamily="Montserrat"
+               Margin="0, 15, 0, 0" />
+
+                <StackPanel Orientation="Horizontal" Margin="0, 5, 0, 0">
+                        <TextBox x:Name="txtAnswer2"
+                                 FontSize="15"
+                                 FontWeight="Medium"
+                                 FontFamily="Montserrat"
+                                 Background="Transparent"
+                                 Foreground="White"
+                                 CaretBrush="LightGray"
+                                 BorderBrush="DarkGray"
+                                 BorderThickness="0, 0, 0, 1"
+                                 Height="28"
+                                 VerticalContentAlignment="Center"
+                                 Margin="0, 5, 0, 0" 
+                                 Width="400"/>
+                        <RadioButton x:Name="rbAnswer2"
+                                     Content="Correct"
+                                     Foreground="DarkGray"
+                                     FontSize="14"
+                                     FontWeight="Medium"
+                                     FontFamily="Montserrat"
+                                     VerticalAlignment="Center" 
+                                     GroupName="AnswersGroup" />
+                 </StackPanel>
+
+                    <TextBlock Text="Third Answer"
+                                Foreground="DarkGray"
+                                FontSize="14"
+                                FontWeight="Medium"
+                                FontFamily="Montserrat"
+                                Margin="0, 15, 0, 0"
+                                />
+                    <StackPanel Orientation="Horizontal" Margin="0, 5, 0, 0">
+                        <TextBox x:Name="txtAnswer3"
+                                 FontSize="15"
+                                 FontWeight="Medium"
+                                 FontFamily="Montserrat"
+                                 Background="Transparent"
+                                 Foreground="White"
+                                 CaretBrush="LightGray"
+                                 BorderBrush="DarkGray"
+                                 BorderThickness="0, 0, 0, 1"
+                                 Height="28"
+                                 VerticalContentAlignment="Center"
+                                 Margin="0, 5, 0, 0" 
+                                 Width="400"/>
+                        <RadioButton x:Name="rbAnswer3"
+                                     Content="Correct"
+                                     Foreground="DarkGray"
+                                     FontSize="14"
+                                     FontWeight="Medium"
+                                     FontFamily="Montserrat"
+                                     VerticalAlignment="Center" 
+                                     GroupName="AnswersGroup" />
+                    </StackPanel>
+                    
+                    <TextBlock Text="Fourth Answer"
+                           Foreground="DarkGray"
+                           FontSize="14"
+                           FontWeight="Medium"
+                           FontFamily="Montserrat"
+                           Margin="0, 15, 0, 0"
+                           />
+                    <StackPanel Orientation="Horizontal" Margin="0, 5, 0, 0">
+                        <TextBox x:Name="txtAnswer4"
+                                 FontSize="15"
+                                 FontWeight="Medium"
+                                 FontFamily="Montserrat"
+                                 Background="Transparent"
+                                 Foreground="White"
+                                 CaretBrush="LightGray"
+                                 BorderBrush="DarkGray"
+                                 BorderThickness="0, 0, 0, 1"
+                                 Height="28"
+                                 VerticalContentAlignment="Center"
+                                 Margin="0, 5, 0, 0" 
+                                 Width="400"/>
+                        <RadioButton x:Name="rbAnswer4"
+                                     Content="Correct"
+                                     Foreground="DarkGray"
+                                     FontSize="14"
+                                     FontWeight="Medium"
+                                     FontFamily="Montserrat"
+                                     VerticalAlignment="Center" 
+                                     GroupName="AnswersGroup" />
+                    </StackPanel>
+                                         
+
+                    <Grid Grid.Column="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+
+                        <Button x:Name="btnAdd"
+                                BorderThickness="0"
+                                Content="Add Question"
+                                FontSize="14"
+                                FontWeight="Medium"
+                                Foreground="White"
+                                FontFamily="Montserrant"
+                                Cursor="Hand"
+                                Grid.Column="1"
+                                Margin="0, 15, 0, 0"
+                                Click="btnAdd_Click"
+                                >
+
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="#801797"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#9423A9"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Width="150" Height="40"
+                                    CornerRadius="20"
+                                    Background="{TemplateBinding Background}">
+                                        <ContentPresenter VerticalAlignment="Center"
+                                  HorizontalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                        <Button x:Name="btnReset"
+                                BorderThickness="0"
+                                Content="Reset"
+                                FontSize="14"
+                                FontWeight="Medium"
+                                Foreground="White"
+                                FontFamily="Montserrant"
+                                Cursor="Hand"
+                                Grid.Column="0"
+                                Margin="0, 15, 0, 0"
+                                Click="btnReset_Click">
+
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="#801797"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#9423A9"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Width="140" Height="40"
+                                                CornerRadius="20"
+                                                Background="{TemplateBinding Background}">
+                                        <ContentPresenter VerticalAlignment="Center"
+                                                HorizontalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+
+                        </Button>
+                    </Grid>
+
+
+                    <Button x:Name="btnReturn"
+                            Content="Return"
+                            FontSize="20"
+                            Foreground="White"
+                            FontFamily="Montserrant"
+                            FontWeight="Bold"
+                            Cursor="Hand"
+                            Click="btnReturn_Click"
+                            Margin="0, 60, 0, 0"
+                            Padding="10,5"
+                            >
+                        <Button.RenderTransform>
+                            <TranslateTransform Y="-50"/>
+                        </Button.RenderTransform>
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="#3B0B39"/>
+                                <Setter Property="TextOptions.TextFormattingMode" Value="Ideal"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="#4B0082"/>
+                                    </Trigger>
+                                    <EventTrigger RoutedEvent="Button.MouseEnter">
+                                        <SoundPlayerAction Source="click_btn.wav"/>
+                                    </EventTrigger>
+                                    <EventTrigger RoutedEvent="Button.Click">
+                                        <SoundPlayerAction Source="click_btn.wav"/>
+                                    </EventTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="140" Height="40" CornerRadius="12" Background="{TemplateBinding Background}" BorderBrush="#6e0e87" BorderThickness="2">
+                                    <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+                </StackPanel>
+
+            </Grid>
+        </Border>
+    </Border>
+</Window>

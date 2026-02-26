@@ -1,0 +1,98 @@
+﻿<Window x:Class="ClientGUI.SplashScreen"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientGUI"
+        mc:Ignorable="d"
+        Title="SplashScreen" Height="550" Width="800"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent">
+
+    <Border CornerRadius="12" BorderThickness="5">
+        <Border.BorderBrush>
+            <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 1">
+                <GradientStop Color="#191970" Offset="0"/>
+                <GradientStop Color="#000080" Offset="0.75"/>
+                <GradientStop Color="#00008B" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.BorderBrush>
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0, 1" EndPoint="1, 0">
+                <GradientStop Color="#191970" Offset="0"/>
+                <GradientStop Color="#000080" Offset="0.75"/>
+                <GradientStop Color="#00008B" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.Background>
+
+        <Grid>
+            <Image Source="/Images/trivia logo.png"
+               Height="118"
+               Width="400"
+               Stretch="Fill"
+               x:Name="MyPath"
+               Margin="100"
+               SnapsToDevicePixels="True"
+               Opacity="0">
+                <Image.Triggers>
+                    <EventTrigger RoutedEvent="Image.Loaded">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <DoubleAnimation Storyboard.TargetName="MyPath"
+                                             Storyboard.TargetProperty="Opacity"
+                                             From="0"
+                                             To="1"
+                                             Duration="0:0:1.5"/>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </Image.Triggers>
+            </Image>
+
+            <TextBlock Margin="460 340 0 0"
+                   Foreground="#FFFFFF"
+                   FontSize="14"
+                   FontFamily="Candara Light"
+                   x:Name="txtA"
+                   Visibility="Collapsed">
+                <TextBlock.Triggers>
+                    <EventTrigger RoutedEvent="TextBlock.Loaded">
+                        <BeginStoryboard>
+                            <Storyboard>
+                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="txtA"
+                                                           Storyboard.TargetProperty="Visibility"
+                                                           BeginTime="0:0:1.5"
+                                                           Duration="0:0:0">
+                                    <DiscreteObjectKeyFrame Value="{x:Static Visibility.Visible}" KeyTime="0:0:0"/>
+                                </ObjectAnimationUsingKeyFrames>
+                                <StringAnimationUsingKeyFrames Storyboard.TargetName="txtA"
+                                                           Storyboard.TargetProperty="Text"
+                                                           BeginTime="0:0:1.5"
+                                                           Duration="0:0:14">
+                                    <DiscreteStringKeyFrame Value="" KeyTime="0:0:0.125"/>
+                                    <DiscreteStringKeyFrame Value="T" KeyTime="0:0:0.25"/>
+                                    <DiscreteStringKeyFrame Value="T R" KeyTime="0:0:0.375"/>
+                                    <DiscreteStringKeyFrame Value="T R I" KeyTime="0:0:0.5"/>
+                                    <DiscreteStringKeyFrame Value="T R I V" KeyTime="0:0:0.625"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I" KeyTime="0:0:0.75"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I A" KeyTime="0:0:0.875"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I A  G" KeyTime="0:0:1.125"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I A  G A" KeyTime="0:0:1.25"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I A  G A M" KeyTime="0:0:1.375"/>
+                                    <DiscreteStringKeyFrame Value="T R I V I A  G A M E" KeyTime="0:0:1.5"/>
+                                </StringAnimationUsingKeyFrames>
+                            </Storyboard>
+                        </BeginStoryboard>
+                    </EventTrigger>
+                </TextBlock.Triggers>
+            </TextBlock>
+        </Grid>
+    </Border>
+
+
+
+</Window>
+
+

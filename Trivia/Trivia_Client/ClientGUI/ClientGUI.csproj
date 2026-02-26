@@ -1,0 +1,60 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Images\IconTrivia.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\adminCrown.png" />
+    <None Remove="Images\back.png" />
+    <None Remove="Images\lock.ico" />
+    <None Remove="Images\LoginBG.jpg" />
+    <None Remove="Images\logo.png" />
+    <None Remove="Images\padlock.png" />
+    <None Remove="Images\sound_off.png" />
+    <None Remove="Images\sound_on.png" />
+    <None Remove="Images\trivia logo.png" />
+    <None Remove="Images\user - Copy.png" />
+    <None Remove="Images\user.ico" />
+    <None Remove="Images\user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\IconTrivia.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\adminCrown.png" />
+    <Resource Include="Images\back.png" />
+    <Resource Include="Images\LoginBG.jpg" />
+    <Resource Include="Images\logo.png" />
+    <Resource Include="Images\sound_off.png" />
+    <Resource Include="Images\sound_on.png" />
+    <Resource Include="Images\trivia logo.png" />
+    <Resource Include="Images\user - Copy.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="music\8_BIT.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="music\bosa.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="music\click_btn.wav">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="music\goon_ginius_100p.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

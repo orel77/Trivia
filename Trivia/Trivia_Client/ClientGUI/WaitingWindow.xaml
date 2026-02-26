@@ -1,0 +1,355 @@
+﻿<Window x:Class="ClientGUI.WaitingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientGUI"
+        mc:Ignorable="d"
+        Title="WaitingWindow" Height="550" Width="800"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="Transparent"
+        MouseDown="Window_MouseDown">
+
+    <Window.Resources>
+        <Storyboard x:Key="waitingAnimation" RepeatBehavior="Forever">
+            <StringAnimationUsingKeyFrames Storyboard.TargetName="waitingTextBlock" Storyboard.TargetProperty="Text">
+                <DiscreteStringKeyFrame Value="Waiting For Other Players." KeyTime="0:0:0.5"/>
+                <DiscreteStringKeyFrame Value="Waiting For Other Players.." KeyTime="0:0:1"/>
+                <DiscreteStringKeyFrame Value="Waiting For Other Players..." KeyTime="0:0:1.5"/>
+            </StringAnimationUsingKeyFrames>
+        </Storyboard>
+    </Window.Resources>
+
+    <Window.Triggers>
+        <EventTrigger RoutedEvent="Window.Loaded">
+            <BeginStoryboard Storyboard="{StaticResource waitingAnimation}"/>
+        </EventTrigger>
+    </Window.Triggers>
+
+    <Border CornerRadius="12">
+        <Border.Background>
+            <ImageBrush ImageSource="/Images/LoginBG.jpg"/>
+        </Border.Background>
+
+        <Border CornerRadius="12"
+                BorderThickness="5"
+                Opacity="0.80">
+            <Border.BorderBrush>
+                <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 1">
+                    <GradientStop Color="#191970" Offset="0"/>
+                    <GradientStop Color="#000080" Offset="0.75"/>
+                    <GradientStop Color="#00008B" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.BorderBrush>
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0, 1" EndPoint="1, 0">
+                    <GradientStop Color="#191970" Offset="0"/>
+                    <GradientStop Color="#000080" Offset="0.75"/>
+                    <GradientStop Color="#00008B" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition/>
+                    <RowDefinition Height="70"/>
+                </Grid.RowDefinitions>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="25"/>
+                        <ColumnDefinition Width="5"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Text="Create Room"
+                               Foreground="Darkgray"
+                               FontSize="12"
+                               FontFamily="Montserrant"
+                               Grid.Column="0"
+                               VerticalAlignment="Center"
+                               Margin="10, 0, 0, 0"/>
+
+                    <Button x:Name="btnMusic"
+                            BorderThickness="0"
+                            Content=""
+                            Width="18"
+                            Height="18"
+                            Cursor="Hand"
+                            Grid.Column="1"
+                            Click="btnMusic_Click"
+                            Background="Transparent">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18" CornerRadius="12" Background="Transparent">
+                                    <Image Source="/Images/sound_on.png" x:Name="MusicImage"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="MusicImage" Property="Opacity" Value="0.7"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+
+                    <Button x:Name="btnMin"
+                            BorderThickness="0"
+                            Content="-"
+                            FontSize="20"
+                            Foreground="White"
+                            FontFamily="Montserrant"
+                            Cursor="Hand"
+                            Grid.Column="3"
+                            Click="btnMin_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="#6e0e87"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="#8a1da0"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18"
+                                        CornerRadius="9"
+                                        Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center"
+                                                      HorizontalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+
+                    <Button x:Name="btnClose"
+                            BorderThickness="0"
+                            Content="X"
+                            FontSize="12"
+                            Foreground="White"
+                            FontFamily="Montserrant"
+                            Cursor="Hand"
+                            Grid.Column="4"
+                            Click="btnClose_Click">
+
+                        <Button.Style>
+                            <Style TargetType="Button">
+                                <Setter Property="Background" Value="#801797"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="#9423A9"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Width="18" Height="18"
+                                        CornerRadius="9"
+                                        Background="{TemplateBinding Background}">
+                                    <ContentPresenter VerticalAlignment="Center"
+                                                      HorizontalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+                </Grid>
+
+                <Grid Grid.Row="1">
+                    <TextBlock x:Name="waitingTextBlock"                               
+                               Text="Waiting For Other Players"
+                               Foreground="Gainsboro"
+                               FontSize="30"
+                               FontWeight="Bold"
+                               FontFamily="Montserrat"
+                               TextWrapping="Wrap"
+                               TextAlignment="Center"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Bottom"/>
+                </Grid>
+
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="80"/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="210"/>
+                        <ColumnDefinition Width="80"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Rectangle Grid.Column="0" Fill="Black" Opacity="0.8"/>
+                    <Rectangle Grid.Column="1" Fill="Black" Opacity="0.4"/>
+                    <Rectangle Grid.Column="2" Fill="Black" Opacity="0.6"/>
+                    <Rectangle Grid.Column="0" Fill="Black" Opacity="0.6"/>
+                    
+                    <Grid Grid.Column="1">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+
+                        <TextBlock x:Name="RoomNameTextBlock" 
+                                   FontSize="20" 
+                                   FontWeight="Bold" 
+                                   Foreground="White" 
+                                   Margin="10" 
+                                   HorizontalAlignment="Center"/>
+
+                        <ScrollViewer Grid.Row="1">
+                            <StackPanel x:Name="playerListPanel" Orientation="Vertical"/>
+                        </ScrollViewer>
+                    </Grid>
+
+                    <Grid Grid.Column="2">
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <Button x:Name="StartGameButton"
+                                Content="Start Game"
+                                Width="150"
+                                Height="50"
+                                Grid.Row="0"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Click="StartGameButton_Click"                                
+                                BorderThickness="0"               
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="White"
+                                Margin="0,30,0,0"
+                                FontFamily="Montserrant"
+                                Cursor="Hand"
+                                Visibility="Collapsed">
+                            
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="#3B0B39"/>
+                                    <Setter Property="TextOptions.TextFormattingMode" Value="Ideal"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#4B0082"/>
+                                        </Trigger>
+                                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                        <EventTrigger RoutedEvent="Button.Click">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Width="150" Height="50" CornerRadius="25" Background="{TemplateBinding Background}" BorderBrush="#6e0e87" BorderThickness="2">
+                                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                        <Button x:Name="StopGameButton"
+                                Content="Cancel Game"
+                                Width="150"
+                                Grid.Row="1"
+                                Height="50"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Click="CancelGameButton_Click"                                
+                                BorderThickness="0"               
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="White"
+                                Margin="0,30,0,0"
+                                FontFamily="Montserrant"
+                                Cursor="Hand"
+                                Visibility="Collapsed">
+
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="#3B0B39"/>
+                                    <Setter Property="TextOptions.TextFormattingMode" Value="Ideal"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#4B0082"/>
+                                        </Trigger>
+                                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                        <EventTrigger RoutedEvent="Button.Click">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Width="150" Height="50" CornerRadius="25" Background="{TemplateBinding Background}" BorderBrush="#6e0e87" BorderThickness="2">
+                                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                        <Button x:Name="LeaveGameButton"
+                                Content="Leave Game"
+                                Width="150"
+                                Height="50"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                Click="LeaveGameButton_Click"                                
+                                BorderThickness="0"               
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="White"
+                                Margin="0,10,0,0"
+                                Grid.Row="1"
+                                FontFamily="Montserrant"
+                                Cursor="Hand"
+                                Visibility="Collapsed">
+
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Background" Value="#3B0B39"/>
+                                    <Setter Property="TextOptions.TextFormattingMode" Value="Ideal"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#4B0082"/>
+                                        </Trigger>
+                                        <EventTrigger RoutedEvent="Button.MouseEnter">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                        <EventTrigger RoutedEvent="Button.Click">
+                                            <SoundPlayerAction Source="click_btn.wav"/>
+                                        </EventTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Width="150" Height="50" CornerRadius="25" Background="{TemplateBinding Background}" BorderBrush="#6e0e87" BorderThickness="2">
+                                        <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+                    </Grid>
+
+                    <Rectangle Grid.Column="3" Fill="Black" Opacity="0.8"/>
+                </Grid>
+            </Grid>
+        </Border>
+    </Border>
+</Window>
+

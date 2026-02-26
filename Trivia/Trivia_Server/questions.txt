@@ -1,0 +1,36 @@
+Enter the question (or type 'stop' to finish adding questions): What is "Gigachad" real name ?
+Enter option 1: Eternos Kantalinov
+Enter option 2: Ernest Khalimov
+Enter option 3: BOBI BOTEN
+Enter option 4: boter.
+Enter the correct answer (1-4): 2
+Question added successfully!
+Enter the question (or type 'stop' to finish adding questions): Is the earth flat ?
+Enter option 1: Yes !
+Enter option 2: no.
+Enter option 3: Yes , no!.
+Enter option 4: nasa is lying, no times no. of course the earth is flat ! do you think i am stupid ?
+Enter the correct answer (1-4): 4
+Question added successfully!
+Enter the question (or type 'stop' to finish adding questions): what is an alpha ?
+Enter option 1: an ancient greek letter.
+Enter option 2: a symbol commonly used in math to show and mark zaviot.
+Enter option 3: a dominant animal in a group of animals.
+Enter option 4: daniel rabinki.
+Enter the correct answer (1-4): 1
+Question added successfully!
+Enter the question (or type 'stop' to finish adding questions): what is illegal to put on a pizza ?
+Enter option 1: tomato.
+Enter option 2: olives.
+Enter option 3: pineapple.
+Enter option 4: human flesh.
+Enter the correct answer (1-4): 3
+Question added successfully!
+Enter the question (or type 'stop' to finish adding questions): What is the meaning of life?
+Enter option 1: to enjoy the small moments that makes us happy
+Enter option 2: our family and friends
+Enter option 3: there is no meaning
+Enter option 4: 42
+Enter the correct answer (1-4): 4
+Question added successfully!
+Enter the question (or type 'stop' to finish adding questions): 
